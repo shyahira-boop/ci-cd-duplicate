@@ -19,3 +19,7 @@ def load_and_process_data(
     print(f"Processed dataset saved to {output_path}")
 
     return df
+
+
+if __name__ == "__main__":
+    load_and_process_data()
